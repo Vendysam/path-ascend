@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Path Ascend</title>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hamburger -->
+      <div class="hamburger" id="hamburger">
+        <div class="line line-1"></div>
+        <div class="line line-2"></div>
+        <div class="line line-3"></div>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav id="desktop-nav">
+        <img src="images/logo.png" class="logo" />
+        <ul class="navigation">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#testimonial">Testimonial</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Nav -->
+      <div class="mobile-view" id="mobile-nav">
+        <img src="images/logo.png" class="logo" />
+        <ul class="navigation">
+          <li><a href="#home" class="mobile-link">Home</a></li>
+          <li><a href="#about" class="mobile-link">About</a></li>
+          <li><a href="#service" class="mobile-link">Services</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#testimonial" class="mobile-link">Testimonial</a></li>
+          <li><a href="#contact" class="mobile-link">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Home -->
+      <section id="home" class="home">
+        <div class="background">
+          <div class="bcg active">
+            <video autoplay muted loop>
+              <source src="images/bcg vide0.mp4" type="video/mp4" />
+            </video>
+            <div class="content">
+              <h1>IT CONSULTANCY</h1>
+              <p>
+                We help businesses navigate the digital landscape with
+                confidence. From strategy to execution, Path Ascend is your
+                trusted technology partner.
+              </p>
+              <button>Read More</button>
+            </div>
+          </div>
+          <div class="bcg">
+            <img
+              src="images/background-1.jpg"
+              alt="Digital Marketing"
+              style="filter: brightness(70%)"
+            />
+            <div class="content">
+              <h1>Digital Marketing</h1>
+              <p>
+                Reach your ideal audience, grow your brand online, and turn
+                clicks into customers with data-driven campaigns that actually
+                work.
+              </p>
+              <button>Read More</button>
+            </div>
+          </div>
+          <div class="bcg">
+            <img src="images/bcg.jpg" alt="Web Development" />
+            <div class="content">
+              <h1>Web Development</h1>
+              <p>
+                Beautiful, fast, and functional websites built to represent your
+                brand and convert visitors into clients on every device.
+              </p>
+              <button>Read More</button>
+            </div>
+          </div>
+          <div class="overlay"></div>
+          <div class="slider-navigation">
+            <div class="nav-btn active"></div>
+            <div class="nav-btn"></div>
+            <div class="nav-btn"></div>
+          </div>
+        </div>
+        <div class="media-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </section>
+
+      <!-- About Us -->
+      <section id="about" class="about-us">
+        <div class="section-header">
+          <h1 class="section-heading">About Us</h1>
+          <div class="underline"></div>
+        </div>
+        <div class="services">
+          <div class="about-service">
+            <div class="service-header">
+              <i class="fas fa-bullseye"></i>
+              <h3>Our Mission</h3>
+            </div>
+            <p class="service-text">
+              We help businesses grow by delivering smart digital strategies
+              that drive real, measurable results not just clicks.
+            </p>
+          </div>
+          <div class="about-service">
+            <div class="service-header">
+              <i class="fas fa-lightbulb"></i>
+              <h3>Innovation First</h3>
+            </div>
+            <p class="service-text">
+              We stay ahead of industry trends so our clients always benefit
+              from the latest tools, platforms, and best practices.
+            </p>
+          </div>
+          <div class="about-service">
+            <div class="service-header">
+              <i class="fas fa-handshake"></i>
+              <h3>Client-Centered</h3>
+            </div>
+            <p class="service-text">
+              Every strategy we build is tailored to your unique goals. We
+              listen, plan, and execute with your success as the priority.
+            </p>
+          </div>
+          <div class="about-service">
+            <div class="service-header">
+              <i class="fas fa-chart-line"></i>
+              <h3>Data-Driven</h3>
+            </div>
+            <p class="service-text">
+              Our decisions are backed by analytics and insights ensuring every
+              campaign and project delivers maximum ROI.
+            </p>
+          </div>
+          <div class="about-service">
+            <div class="service-header">
+              <i class="fas fa-users"></i>
+              <h3>Expert Team</h3>
+            </div>
+            <p class="service-text">
+              Our team of seasoned digital professionals brings years of
+              hands-on experience across marketing, development, and IT.
+            </p>
+          </div>
+          <div class="about-service">
+            <div class="service-header">
+              <i class="fas fa-shield-alt"></i>
+              <h3>Trusted &amp; Reliable</h3>
+            </div>
+            <p class="service-text">
+              We build long-term partnerships founded on transparency,
+              accountability, and consistent delivery on our promises.
+            </p>
+          </div>
+          <div class="about-us-img-wrapper">
+            <img src="images/about-us.png" alt="About Us Image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="service" class="service">
+        <h2 class="service-head">Our Services</h2>
+        <div class="row">
+          <div class="column">
+            <div class="card">
+              <div class="icon-wrapper"><i class="ri-megaphone-line"></i></div>
+              <h3>Digital Marketing</h3>
+              <p>
+                We craft targeted campaigns that reach the right audience, boost
+                brand awareness, and turn traffic into loyal customers.
+              </p>
+              <div class="more">
+                <a target="_blank" href="Blog/digital.html"
+                  ><h3>
+                    READ MORE <i class="fa-solid fa-angle-right icon"></i></h3
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="column">
+            <div class="card">
+              <div class="icon-wrapper"><i class="fa-solid fa-code"></i></div>
+              <h3>Web Development</h3>
+              <p>
+                From sleek landing pages to full-scale web applications, we
+                build fast, responsive, and visually stunning websites.
+              </p>
+              <div class="more">
+                <a target="_blank" href="Blog/webDev.html"
+                  ><h3>
+                    READ MORE <i class="fa-solid fa-angle-right icon"></i></h3
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="column">
+            <div class="card">
+              <div class="icon-wrapper">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <h3>Social Media Management</h3>
+              <p>
+                We manage your social presence end-to-end: content creation,
+                scheduling, engagement, and growth strategy across all
+                platforms.
+              </p>
+              <div class="more">
+                <a target="_blank" href="Blog/Social.html"
+                  ><h3>
+                    READ MORE <i class="fa-solid fa-angle-right icon"></i></h3
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="column">
+            <div class="card">
+              <div class="icon-wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+              <h3>SEO Optimization</h3>
+              <p>
+                We optimize your website to rank higher on search engines, drive
+                organic traffic, and keep you ahead of your competition.
+              </p>
+              <div class="more">
+                <a target="_blank" href="Blog/digital.html"
+                  ><h3>
+                    READ MORE <i class="fa-solid fa-angle-right icon"></i></h3
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="column">
+            <div class="card">
+              <div class="icon-wrapper">
+                <i class="ri-shake-hands-line"></i>
+              </div>
+              <h3>IT Consultancy</h3>
+              <p>
+                We provide expert guidance to help your business leverage the
+                right technology solutions for efficiency and long-term growth.
+              </p>
+              <div class="more">
+                <a target="_blank" href="Blog/digital.html"
+                  ><h3>
+                    READ MORE <i class="fa-solid fa-angle-right icon"></i></h3
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="column">
+            <div class="card">
+              <div class="icon-wrapper">
+                <i class="fa-solid fa-pen-to-square"></i>
+              </div>
+              <h3>Content Creation</h3>
+              <p>
+                From blog posts to brand copy, we produce compelling content
+                that tells your story, builds authority, and engages your
+                audience.
+              </p>
+              <div class="more">
+                <a target="_blank" href="Blog/digital.html"
+                  ><h3>
+                    READ MORE <i class="fa-solid fa-angle-right icon"></i></h3
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section class="blog-section" id="blog">
+        <div class="section-header">
+          <h1 class="section-heading">Our Blog</h1>
+          <div class="underline"></div>
+        </div>
+        <p class="blog-intro">
+          Insights, tips, and strategies to help your business thrive online.
+        </p>
+        <div class="blog-grid">
+          <div class="blog-card">
+            <div class="blog-icon"><i class="ri-megaphone-line"></i></div>
+            <div class="blog-card-body">
+              <span class="blog-tag">Digital Marketing</span>
+              <h3>How Digital Marketing Can Transform Your Business Growth</h3>
+              <p>
+                Learn how targeted campaigns, SEO, and data-driven strategies
+                can take your brand from invisible to unstoppable.
+              </p>
+              <a href="Blog/digital.html" target="_blank" class="blog-read-btn"
+                >Read Article <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-icon"><i class="fa-solid fa-code"></i></div>
+            <div class="blog-card-body">
+              <span class="blog-tag">Web Development</span>
+              <h3>
+                Why a Great Website Is the Foundation of Your Digital Presence
+              </h3>
+              <p>
+                Your website is your hardest-working employee. Here's what
+                separates a site that converts from one that just sits there.
+              </p>
+              <a href="Blog/webDev.html" target="_blank" class="blog-read-btn"
+                >Read Article <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="blog-card">
+            <div class="blog-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div class="blog-card-body">
+              <span class="blog-tag">Social Media</span>
+              <h3>
+                Social Media Management: Turning Followers Into Loyal Customers
+              </h3>
+              <p>
+                Consistency, strategy, and the right content mix — discover how
+                to make your social platforms actually work for you.
+              </p>
+              <a href="Blog/Social.html" target="_blank" class="blog-read-btn"
+                >Read Article <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End of Blog -->
+
+      <!-- Testimonials -->
+      <section class="testimonial" id="testimonial">
+        <h2>Testimonials</h2>
+        <h1>What our customers say</h1>
+        <div class="section__grid">
+          <div class="section__card">
+            <span><i class="ri-double-quotes-l"></i></span>
+            <h4>Love the simplicity</h4>
+            <p>
+              They understood our brand and created a stunning website design.
+              Professional, responsive, and on-time delivery. Highly
+              recommended!
+            </p>
+            <img src="images/tessy.png" alt="user" />
+            <h5>Tessy Samuel</h5>
+            <h6>Managing Director</h6>
+          </div>
+          <div class="section__card">
+            <span><i class="ri-double-quotes-l"></i></span>
+            <h4>Excellent Designs</h4>
+            <p>
+              Efficient, reliable, and results-oriented. Visually appealing
+              website, improved online visibility. Highly recommended!
+            </p>
+            <img src="images/tessy.png" alt="user" />
+            <h5>Tessy Samuel</h5>
+            <h6>CEO &amp; Founder</h6>
+          </div>
+          <div class="section__card">
+            <span><i class="ri-double-quotes-l"></i></span>
+            <h4>Efficient and Reliable</h4>
+            <p>
+              Best decision we made. Stunning website, exceptional support.
+              Always available and prompt issue resolution. Hassle-free
+              experience!
+            </p>
+            <img src="images/tessy.png" alt="user" />
+            <h5>Tessy Samuel</h5>
+            <h6>Fashion Designer</h6>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <div class="contact-wrapper">
+          <div class="contact-left"></div>
+          <div class="contact-right">
+            <h1 class="contact-heading">Contact</h1>
+            <form onsubmit="return validateForm();">
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="field"
+                  id="contact-name"
+                  onkeyup="validateName()"
+                  autocomplete="off"
+                  placeholder=" "
+                />
+                <label class="input-label">Full Name</label>
+                <span id="name-error"></span>
+              </div>
+              <div class="input-group">
+                <input
+                  type="email"
+                  class="field"
+                  id="contact-email"
+                  onkeyup="validateEmail()"
+                  autocomplete="off"
+                  placeholder=" "
+                />
+                <label class="input-label">Email</label>
+                <span id="email-error"></span>
+              </div>
+              <div class="input-group">
+                <textarea
+                  class="field"
+                  id="contact-message"
+                  onkeyup="validateMessage()"
+                  placeholder=" "
+                ></textarea>
+                <label class="message">Message</label>
+                <span id="message-error"></span>
+              </div>
+              <span id="submit-error"></span>
+              <input type="submit" class="submit-btn" value="Submit" />
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <section>
+        <footer>
+          <div class="footer_container">
+            <div class="sec about">
+              <h2>About Us</h2>
+              <p>
+                Path Ascend is a full-service digital agency helping businesses
+                grow through smart marketing, innovative web solutions, and
+                expert IT consultancy.
+              </p>
+              <ul class="sci">
+                <li>
+                  <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </li>
+              </ul>
+            </div>
+            <div class="sec links">
+              <h2>Get Help</h2>
+              <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Help</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="sec links">
+              <h2>Links</h2>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#service">Services</a></li>
+                <li><a href="#testimonial">Testimonial</a></li>
+              </ul>
+            </div>
+            <div class="sec">
+              <h2>Contact Us</h2>
+              <ul class="info">
+                <li>
+                  <span><i class="fa-solid fa-phone"></i></span>
+                  <p><a href="tel:+2348035797556">+234 803 579 7556</a></p>
+                </li>
+                <li>
+                  <span><i class="fa-solid fa-envelope"></i></span>
+                  <p>
+                    <a href="mailto:info@pathascend.com">info@pathascend.com</a>
+                  </p>
+                </li>
+                <li>
+                  <span><i class="fa-solid fa-location-dot"></i></span>
+                  <p>
+                    <a href="#"
+                      >No.21 Nwafor Street, Orji, Owerri North, Imo State,
+                      Nigeria</a
+                    >
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </footer>
+        <div class="copyrightText">
+          <p>Copyright &copy; 2025 Path Ascend. All rights reserved.</p>
+        </div>
+      </section>
+    </div>
+    <!-- end .container -->
+
+    <!-- Scroll to Top -->
+    <div id="progress">
+      <span><i class="fa-solid fa-arrow-up"></i></span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
